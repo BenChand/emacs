@@ -176,11 +176,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793956548,
-        "narHash": "sha256-4Ml+sg6VyqMQMHb1X/wtwRbo/ORd+qJRnyF0yOThQB4=",
+        "lastModified": 1795358325,
+        "narHash": "sha256-wuh1fFBlmN5flVZXPfPdZ6klOKW9aaNNQrWADkv1gGU=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "a0c62241aeda51fb2d57f575b5ae4e9d81e9580a",
+        "rev": "a7a5624f5e6dcd4b3de9e35d7100ef44b2806210",
         "type": "github"
       },
       "original": {
