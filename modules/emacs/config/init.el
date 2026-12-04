@@ -55,6 +55,7 @@
        (nix +lsp)
        (rust +lsp)
        (ruby +lsp)
+       (haskell +lsp)
        (org
         +pretty
         +dragndrop

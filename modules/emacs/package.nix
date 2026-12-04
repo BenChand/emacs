@@ -13,6 +13,8 @@
         doomLocalDir = "~/.local/share/nix-doom";
         extraBinPackages = with pkgs'; [
           graphviz
+          ghc
+          haskellPackages.haskell-language-server
           ripgrep
           nil
           tree-sitter
