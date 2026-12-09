@@ -53,6 +53,7 @@
        yaml
        sh
        (nix +lsp)
+       (python +lsp)
        (rust +lsp)
        (ruby +lsp)
        (haskell +lsp)

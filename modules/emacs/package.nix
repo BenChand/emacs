@@ -15,6 +15,8 @@
           graphviz
           ghc
           haskellPackages.haskell-language-server
+          python314Packages.python-lsp-server
+          python314Packages.python-lsp-ruff
           ripgrep
           nil
           tree-sitter
